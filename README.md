@@ -1,45 +1,29 @@
-<h1 align="center">Hi there, I'm Ashot 👋</h1>
+# Ashot Barseghyan
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7F7F7&width=435&lines=Laravel+%7C+Full-stack+Developer;Always+learning+new+things..." alt="Typing SVG" />
-</p>
+**Software Developer | PHP & Laravel | AI Integrations, Payments & Automation**
 
----
+[Portfolio & CV](https://ashotbarseghyan.com/) · [LinkedIn](https://www.linkedin.com/in/ash-barseghyan/) · [Email](mailto:ashbarseghyan99@gmail.com)
 
-## 🧑‍💻 About Me
+I'm a backend-focused software developer with **5+ years of experience** building and maintaining web applications. My work includes application architecture, APIs, database design, payment integrations, AI-powered features, and workflow automation.
 
-- 🔭 I’m currently working with Laravel, PHP, and modern JS frameworks.
-- 🌱 Constantly exploring advanced backend tools, APIs, and CI/CD workflows.
-- 💬 Ask me about Laravel internals, performance optimization, or API design.
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/ash-barseghyan) • [Email](mailto:ashbarseghyan99@gmail.com)
+I implement features independently and collaborate with teams on production systems.
 
----
+## Technical focus
 
-## 🚀 Technologies & Tools
+| Area | Technologies and experience |
+| --- | --- |
+| Backend | PHP, Laravel, MySQL, REST APIs, Eloquent, Sanctum |
+| Application interfaces | Filament, Livewire, Blade, React, Next.js, TypeScript, Vue |
+| Payments & integrations | Payment gateways, webhooks, transaction handling, electronic fiscal receipts |
+| AI & automation | OpenAI, Anthropic Claude, Google Gemini, n8n, RAG, knowledge-base retrieval, media generation |
+| Delivery & operations | Redis, queues, Docker, Git, GitLab CI/CD, testing, production support |
 
-<p>
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-ba0b25?logo=laravel&logoColor=white&style=for-the-badge" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=for-the-badge" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?logo=PHP&logoColor=white&style=for-the-badge" />
-  <img alt="C++" src="https://img.shields.io/badge/-C++-2b6bff?logo=c%2B%2B&logoColor=white&style=for-the-badge" />
-  <img alt="Qt" src="https://img.shields.io/badge/Qt-2ff578?logo=Qt&logoColor=white&style=for-the-badge" />
-  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&style=for-the-badge" />
-  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&style=for-the-badge" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-005C84?logo=MySQL&logoColor=white&style=for-the-badge" />
-</p>
+## How I work
 
----
+I contribute to technical architecture, develop application logic, integrate external services, and support existing products. I use **Codex, Claude, and other AI tools** alongside code review and testing, and take responsibility for the work I deliver.
 
-## 📊 GitHub Stats
+## Selected work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshBarseghyan&show_icons=true&theme=radical" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshBarseghyan&layout=compact&theme=radical" alt="Top Languages" height="170" />
-</p>
+My [portfolio](https://ashotbarseghyan.com/) explains my responsibilities and technical contributions across team projects. It also includes anonymous examples of AI and automation work; confidential client and company details remain private.
 
----
-
-## 🌟 Featured Projects
-
-<!-- Optional: Replace with real projects -->
-- 🔗 [Awesome Laravel Package]()
+**Based in Armenia. Open to remote backend and full-stack roles, contract work, and freelance projects.**
