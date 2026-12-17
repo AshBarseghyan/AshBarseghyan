@@ -6,11 +6,13 @@
 
 I'm a backend-focused software developer with **5+ years of experience** building and maintaining web applications. My work includes application architecture, APIs, database design, payment integrations, AI-powered features, and workflow automation.
 
-I implement features independently and collaborate with teams on production systems.
+My strongest expertise is PHP, Laravel, and MySQL. I have working knowledge of React, Next.js, and Vue for frontend changes and collaboration with frontend developers.
+
+I implement backend features independently and collaborate with teams on production systems.
 
 ## Technologies & tools
 
-### Backend
+### Core stack — PHP & Laravel
 
 <p>
   <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" />
@@ -21,7 +23,7 @@ I implement features independently and collaborate with teams on production syst
   <img alt="Livewire" src="https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&amp;logo=livewire&amp;logoColor=white" />
 </p>
 
-### Frontend
+### Frontend support (working knowledge)
 
 <p>
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" />
